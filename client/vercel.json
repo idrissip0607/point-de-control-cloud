@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://point-de-control-cloud.vercel.app/api/$1"
+    }
+  ]
+}
