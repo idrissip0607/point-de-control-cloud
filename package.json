@@ -1,0 +1,14 @@
+{
+  "name": "mern-vercel-deploy",
+  "version": "1.0.0",
+  "description": "Racine du projet MERN pour orchestration locale",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
